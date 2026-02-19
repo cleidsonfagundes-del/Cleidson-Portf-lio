@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio Executivo — Cleidson Fagundes</title>
+  <meta name="description" content="Portfólio executivo com destaques, métricas de impacto, trajetória e competências em Vendas B2B SaaS, GTM e RevOps." />
+
+  <style>
+    :root{
+      --bg: #0b1220;
+      --panel: rgba(255,255,255,.06);
+      --panel-2: rgba(255,255,255,.09);
+      --text: rgba(255,255,255,.88);
+      --muted: rgba(255,255,255,.70);
+      --subtle: rgba(255,255,255,.55);
+      --line: rgba(255,255,255,.12);
+
+      --brand: #34d399;   /* emerald */
+      --brand2: #60a5fa;  /* blue */
+      --brand3: #a78bfa;  /* violet */
+      --warn: #fbbf24;    /* amber */
+      --danger:#fb7185;   /* rose */
+
+      --shadow: 0 12px 40px rgba(0,0,0,.35);
+      --radius: 18px;
+      --radius2: 26px;
+
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: var(--font);
+      color: var(--text);
+      background:
+        radial-gradient(1000px 700px at 18% -10%, rgba(96,165,250,.25), transparent 60%),
+        radial-gradient(900px 650px at 90% 10%, rgba(52,211,153,.18), transparent 55%),
+        radial-gradient(900px 650px at 70% 105%, rgba(167,139,250,.18), transparent 55%),
+        linear-gradient(180deg, #070b14, var(--bg) 30%, #070b14 120%);
+      letter-spacing: .2px;
+    }
+
+    a{color:inherit}
+    .wrap{max-width:1100px; margin:0 auto; padding:28px 18px 64px}
+    .topbar{
+      display:flex; gap:14px; align-items:center; justify-content:space-between;
+      position: sticky; top: 10px; z-index: 8;
+      background: rgba(11,18,32,.55);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+      border-radius: 999px;
+      padding: 10px 12px;
+      box-shadow: 0 8px 30px rgba(0,0,0,.25);
+    }
+    .brandmark{
+      display:flex; align-items:center; gap:10px;
+      padding-left:6px;
+      min-width: 220px;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:50%;
+      background: linear-gradient(135deg, var(--brand2), var(--brand));
+      box-shadow: 0 0 0 6px rgba(96,165,250,.12);
+    }
+    .brandmark .t1{font-weight:700; font-size: 13px; line-height:1.2}
+    .brandmark .t2{font-size:12px; color:var(--subtle); line-height:1.2}
+    nav{display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end}
+    nav a{
+      text-decoration:none;
+      font-size:12px;
+      color: var(--muted);
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: .18s ease;
+      white-space: nowrap;
+    }
+    nav a:hover{
+      border-color: var(--line);
+      background: rgba(255,255,255,.04);
+      color: #fff;
+    }
+
+    .hero{
+      margin-top: 18px;
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+    @media (max-width: 920px){
+      .hero{grid-template-columns: 1fr; }
+      .brandmark{min-width: auto}
+      nav{justify-content:flex-start}
+      .topbar{border-radius: 18px}
+    }
+
+    .card{
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      border-radius: var(--radius2);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .card-inner{ padding: 18px; }
+
+    .headline{display:flex; flex-direction:column; gap:10px}
+    .name{
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: .4px;
+      margin: 0;
+    }
+    .role{
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height:1.4;
+    }
+    .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top: 6px}
+    .chip{
+      font-size: 12px;
+      color: rgba(255,255,255,.82);
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      padding: 7px 10px;
+      border-radius: 999px;
+    }
+    .chip strong{color:#fff}
+
+    .cta-row{display:flex; gap:10px; flex-wrap:wrap; margin-top: 12px}
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      text-decoration:none;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.05);
+      color: #fff;
+      font-size: 12px;
+      transition: .18s ease;
+    }
+    .btn:hover{ transform: translateY(-1px); background: rgba(255,255,255,.07); }
+    .btn.primary{
+      border-color: rgba(52,211,153,.35);
+      background: linear-gradient(135deg, rgba(52,211,153,.22), rgba(96,165,250,.14));
+    }
+
+    .portrait{display:grid; grid-template-rows: auto 1fr}
+    .portrait .img-wrap{padding: 18px 18px 12px}
+    .portrait img{
+      width:100%; height:auto; display:block;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.12);
+      box-shadow: 0 16px 50px rgba(0,0,0,.35);
+    }
+    .portrait .mini{
+      padding: 0 18px 18px;
+      color: var(--subtle);
+      font-size: 12px;
+      line-height:1.5;
+    }
+
+    section{ margin-top: 14px; }
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:12px;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+    }
+    .section-title h2{
+      margin:0;
+      font-size: 14px;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.86);
+    }
+    .section-title p{margin:0; font-size: 12px; color: var(--subtle);}
+
+    .grid{display:grid; gap: 12px; padding: 14px;}
+    .grid.kpis{ grid-template-columns: repeat(12, 1fr); }
+    @media (max-width: 920px){ .grid.kpis{ grid-template-columns: 1fr; } }
+
+    .kpi{
+      grid-column: span 4;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      border-radius: var(--radius);
+      padding: 14px;
+      display:flex;
+      gap: 12px;
+      align-items: center;
+      min-height: 92px;
+    }
+    @media (max-width: 920px){ .kpi{grid-column: span 12;} }
+
+    .kpi .val{font-weight: 900; font-size: 22px; letter-spacing: .2px; line-height: 1.05; white-space: nowrap;}
+    .kpi .lbl{font-size: 12px; color: var(--muted); line-height:1.35;}
+
+    .badge{
+      width: 42px; height: 42px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(96,165,250,.22), rgba(52,211,153,.16));
+      border: 1px solid rgba(255,255,255,.12);
+      display:grid; place-items:center;
+      flex: 0 0 auto;
+    }
+    .badge svg{opacity:.95}
+
+    .split{
+      display:grid; gap:12px;
+      grid-template-columns: 1fr 1fr;
+      padding: 14px;
+    }
+    @media (max-width: 920px){ .split{grid-template-columns:1fr;} }
+
+    .panel{
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      border-radius: var(--radius);
+      padding: 14px;
+    }
+    .panel h3{margin: 0 0 6px; font-size: 13px; letter-spacing: .4px;}
+    .panel p{ margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .panel ul{ margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .panel li{ margin: 4px 0; }
+
+    .meter{ margin-top: 10px; display:grid; gap: 10px; }
+    .barrow{
+      display:grid;
+      grid-template-columns: 120px 1fr 52px;
+      gap: 10px;
+      align-items:center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .bar{
+      height: 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      overflow:hidden;
+      position: relative;
+    }
+    .fill{
+      height:100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(96,165,250,.92), rgba(52,211,153,.92));
+      width: 0%;
+      animation: grow 1.1s ease forwards;
+    }
+    .fill.v2{ background: linear-gradient(90deg, rgba(167,139,250,.92), rgba(96,165,250,.92)); }
+    .fill.v3{ background: linear-gradient(90deg, rgba(52,211,153,.92), rgba(251,191,36,.92)); }
+    @keyframes grow { to { width: var(--w); } }
+
+    .timeline{ padding: 14px; display:grid; gap: 12px; }
+    .t-item{
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      border-radius: var(--radius);
+      padding: 14px;
+      position: relative;
+      overflow: hidden;
+    }
+    .t-item:before{
+      content:"";
+      position:absolute;
+      inset: -2px auto -2px -2px;
+      width: 6px;
+      background: linear-gradient(180deg, rgba(96,165,250,.9), rgba(52,211,153,.85), rgba(167,139,250,.75));
+      opacity:.9;
+    }
+    .t-top{ display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:baseline; }
+    .t-top h3{ margin:0; font-size: 14px; }
+    .t-top .meta{ color: var(--subtle); font-size: 12px; }
+    .tags{ display:flex; flex-wrap:wrap; gap:8px; margin-top: 10px; }
+    .tag{
+      font-size: 11px;
+      color: rgba(255,255,255,.78);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.03);
+      padding: 6px 10px;
+      border-radius: 999px;
+    }
+
+    .entity{
+      text-decoration:none;
+      border-bottom: 1px dashed rgba(255,255,255,.22);
+    }
+    .entity:hover{ border-bottom-color: rgba(52,211,153,.7); }
+
+    .quad{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    @media (max-width: 600px){ .quad{grid-template-columns:1fr;} }
+    .q{
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      padding: 12px;
+    }
+    .q h4{ margin: 0 0 6px; font-size: 12px; letter-spacing:.5px; text-transform: uppercase;}
+    .q p{ margin:0; font-size: 12px; color: var(--muted); line-height:1.6;}
+
+    .foot{
+      margin-top: 14px;
+      padding: 16px 18px;
+      color: var(--subtle);
+      font-size: 12px;
+      line-height: 1.65;
+      border-top: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+    }
+    .hr{height:1px; background: var(--line); margin: 10px 0;}
+
+    .muted{ color: var(--subtle); }
+    .small{ font-size:12px; color: var(--subtle); }
+    .mono{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+
+    /* print */
+    @media print{
+      body{ background: #fff; color:#0b1220; }
+      .topbar{ position: static; background: #fff; border-color: #ddd; box-shadow:none; }
+      .card, .kpi, .panel, .t-item{ box-shadow:none; background:#fff; border-color:#ddd; }
+      .section-title{ background:#f7f7f7; border-color:#ddd; }
+      .chip,.tag,.btn{ border-color:#ddd; background:#fff; color:#0b1220; }
+      .portrait .mini, .role, .lbl, .panel p, .panel ul, .meta, .muted, .small{ color:#1f2937 !important; }
+      .foot{ background:#fff; border-color:#ddd; }
+      a{ text-decoration:none; color:#0b1220; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap" id="top">
+
+    <!-- Topbar -->
+    <div class="topbar" role="navigation" aria-label="Navegação principal">
+      <div class="brandmark">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <div class="t1">Portfólio Executivo</div>
+          <div class="t2">Vendas B2B SaaS • GTM • RevOps</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#destaques">Destaques</a>
+        <a href="#impacto-arkmeds">Impacto 2024–Atual</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#competencias">Competências</a>
+        <a href="#formacao">Formação</a>
+        <a href="#perfil">Perfil</a>
+        <a href="#fontes">Fontes</a>
+      </nav>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="card">
+        <div class="card-inner">
+          <div class="headline">
+            <h1 class="name">Cleidson Fagundes</h1>
+            <p class="role">
+              Head Comercial • Sales Director • VP Sales<br/>
+              B2B SaaS • Revenue Growth • Go-to-Market Strategy • Revenue Operations
+            </p>
+          </div>
+
+          <div class="chips" aria-label="Contato e localização">
+            <div class="chip"><strong>Local:</strong> Belo Horizonte, MG — Brasil</div>
+            <div class="chip"><strong>Telefone:</strong> +55 11 95316-0996</div>
+            <div class="chip"><strong>E-mail:</strong> cleidson.fagundes@gmail.com</div>
+            <div class="chip"><strong>LinkedIn:</strong> linkedin.com/in/cleidson-fagundes-b3b51ab8</div>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn primary" href="mailto:cleidson.fagundes@gmail.com">Contato por e-mail</a>
+            <a class="btn" href="https://www.linkedin.com/in/cleidson-fagundes-b3b51ab8" target="_blank" rel="noopener">Abrir LinkedIn</a>
+            <a class="btn" href="#experiencia">Ver trajetória</a>
+            <a class="btn" href="#" onclick="window.print(); return false;" title="Imprimir / salvar como PDF">Imprimir / PDF</a>
+          </div>
+
+          <div class="hr"></div>
+
+          <div class="panel">
+            <h3>Resumo Executivo</h3>
+            <p>
+              Executivo de Vendas B2B e SaaS com mais de 20 anos liderando operações de receita,
+              gestão de P&amp;L e estruturação de times comerciais (SDR, AE, CSM) com até 40+ profissionais.
+              Forte atuação em governança de pipeline, forecast, unit economics e integração entre Vendas,
+              Marketing, Produto e Customer Success.
+              <span class="muted">[Source]</span>
+              <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">Cleidson_Fagundes_CV.pdf</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card portrait">
+        <div class="img-wrap">
+          <!-- asset local -->
+          <img src="assets/profile.png" alt="Foto profissional em estúdio (camiseta preta, fundo cinza escuro)" loading="eager" />
+        </div>
+        <div class="mini">
+          Foto em estilo corporativo (ideal para capa/hero e LinkedIn).
+          <span class="muted">Fonte original:</span>
+          <a class="entity" href="https://www.genspark.ai/api/files/s/SZJG6SAi" target="_blank" rel="noopener">Imagem (headshot)</a>
+          <span class="muted">[Source]</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Destaques -->
+    <section id="destaques" class="card" aria-label="Destaques">
+      <div class="section-title">
+        <h2>Destaques</h2>
+        <p>KPIs &amp; impacto (visão executiva)</p>
+      </div>
+
+      <div class="grid kpis">
+        <div class="kpi">
+          <div class="badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M4 19V5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M4 19H20" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M7 15l4-4 3 3 6-7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="val">+35%</div>
+            <div class="lbl">Crescimento na receita (Arkmeds — 2024–Atual) <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></div>
+          </div>
+        </div>
+
+        <div class="kpi">
+          <div class="badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M7 7h10" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M7 17h10" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M8.5 12h7" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="val">+6 p.p.</div>
+            <div class="lbl">Aumento de margem EBITDA (Arkmeds) <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></div>
+          </div>
+        </div>
+
+        <div class="kpi">
+          <div class="badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M16 11c1.66 0 3-1.34 3-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3Z" stroke="white" stroke-width="1.8"/>
+              <path d="M8 11c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3Z" stroke="white" stroke-width="1.8"/>
+              <path d="M8 13c-2.2 0-4 1.34-4 3v2" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M16 13c-2.2 0-4 1.34-4 3v2" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="val">278</div>
+            <div class="lbl">Novos clientes SaaS (Arkmeds) <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></div>
+          </div>
+        </div>
+
+        <div class="kpi">
+          <div class="badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M4 12h16" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M12 4v16" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="val">111%</div>
+            <div class="lbl">Atingimento da meta (SaaS) <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></div>
+          </div>
+        </div>
+
+        <div class="kpi">
+          <div class="badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3l3 6 6 .9-4.5 4.4 1.1 6.3L12 17.8 6.4 20.9l1.1-6.3L3 9.9 9 9l3-6Z" stroke="white" stroke-width="1.6" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="val">R$ 688 mil</div>
+            <div class="lbl">Receita Arkmeds Academy <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></div>
+          </div>
+        </div>
+
+        <div class="kpi">
+          <div class="badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M3 20h18" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M6 17V9" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M12 17V5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M18 17v-7" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="val">+9.400%</div>
+            <div class="lbl">Crescimento (Arkmeds Academy) <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="small" style="padding: 0 14px 14px;">
+        Métricas consolidadas a partir do CV e do infográfico de impacto (Arkmeds 2024–Atual).
+        <span class="muted">[Sources]</span>
+        <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>,
+        <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a>
+      </div>
+    </section>
+
+    <!-- Impacto Arkmeds -->
+    <section id="impacto-arkmeds" class="card" aria-label="Impacto Arkmeds">
+      <div class="section-title">
+        <h2>Impacto 2024–Atual em Arkmeds</h2>
+        <p>Resultados + engenharia de crescimento</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>Resumo do impacto (Arkmeds)</h3>
+          <p>
+            Liderança da operação comercial em SaaS, Hardware e Educação Corporativa, com gestão de P&amp;L,
+            crescimento de receita e evolução de margem, além de expansão internacional.
+            <span class="muted">[Source]</span>
+            <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">Cleidson_Fagundes_CV.pdf</a>
+          </p>
+
+          <ul>
+            <li><strong>SaaS:</strong> 111% da meta, +38% YoY, 278 novos clientes. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></li>
+            <li><strong>Hardware:</strong> 114% da meta, +51% YoY. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+            <li><strong>Academy:</strong> R$ 688 mil e +9.400% de crescimento. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></li>
+            <li><strong>Expansão:</strong> presença internacional (Chile, México, Peru e Angola aparecem no infográfico). <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Metas (histórico de performance)</h3>
+          <p class="muted">Barras ilustrativas (meta batida acima de 100%). <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></p>
+
+          <div class="meter" role="img" aria-label="Barras de performance">
+            <div class="barrow">
+              <div><strong>SAMSUNG</strong></div>
+              <div class="bar"><div class="fill" style="--w: 100%"></div></div>
+              <div class="mono">125%</div>
+            </div>
+            <div class="barrow">
+              <div><strong>PRAVALER</strong></div>
+              <div class="bar"><div class="fill v2" style="--w: 100%"></div></div>
+              <div class="mono">137%</div>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+
+          <h3>Os 3 pilares (execução com escala)</h3>
+          <div class="quad">
+            <div class="q">
+              <h4>Pessoas</h4>
+              <p>Capacitação e performance para elevar previsibilidade e ritmo comercial.</p>
+            </div>
+            <div class="q">
+              <h4>Processos</h4>
+              <p>Rastreabilidade, cadências e governança para decisões orientadas a dados. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></p>
+            </div>
+            <div class="q">
+              <h4>Tecnologia</h4>
+              <p>Stack e automação (SaaS/Hardware) como base de escala e confiabilidade operacional. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></p>
+            </div>
+            <div class="q">
+              <h4>Academy</h4>
+              <p>Educação como motor de GTM e expansão (receita e aceleração do funil). <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="small" style="padding: 0 14px 14px;">
+        Referência visual do slide: <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico “Cleidson Fagundes &amp; Arkmeds”</a> <span class="muted">[Source]</span>
+      </div>
+    </section>
+
+    <!-- Experiência -->
+    <section id="experiencia" class="card" aria-label="Experiência profissional">
+      <div class="section-title">
+        <h2>Experiência</h2>
+        <p>Trajetória e entregas (com números)</p>
+      </div>
+
+      <div class="timeline">
+        <div class="t-item">
+          <div class="t-top">
+            <h3><a class="entity" href="#impacto-arkmeds">ARKMEDS</a> — Diretor Comercial | Growth &amp; Expansão de Mercado</h3>
+            <div class="meta">2024 — Atual</div>
+          </div>
+          <p>
+            Responsável pela operação comercial SaaS, Hardware e Educação Corporativa no setor de saúde, com gestão de equipe e P&amp;L.
+            <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>
+          </p>
+          <ul>
+            <li>Gestão de equipe (16 profissionais). <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+            <li>+35% receita e +6 p.p. EBITDA. <span class="muted">[Sources]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>, <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></li>
+            <li>SaaS: 111% meta | +38% YoY | 278 novos clientes. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+            <li>Hardware: 114% meta | +51% YoY. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+            <li>Academy: R$ 688 mil | +9.400%. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></li>
+          </ul>
+          <div class="tags">
+            <span class="tag">RevOps</span>
+            <span class="tag">GTM</span>
+            <span class="tag">P&amp;L</span>
+            <span class="tag">Pipeline &amp; Forecast</span>
+            <span class="tag">SaaS + Hardware</span>
+            <span class="tag">Enablement / Academy</span>
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-top">
+            <h3>SAMSUNG ELECTRONICS — Gerente Comercial</h3>
+            <div class="meta">2019 — 2024</div>
+          </div>
+          <p>
+            Gestão orientada por dados (CRM, SAP, Power BI), com responsabilidade de P&amp;L e operação de alto faturamento.
+            <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>
+          </p>
+          <ul>
+            <li>Budget anual de R$ 100 milhões; equipe de 35 profissionais. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+            <li>125%+ das metas por 3 anos consecutivos; +30% market share. <span class="muted">[Sources]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>, <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></li>
+            <li>Contribuição direta de R$ 60 milhões em lucro líquido. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+            <li>P&amp;L de operação com faturamento anual superior a R$ 400 milhões. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Enterprise Sales</span>
+            <span class="tag">Data-driven</span>
+            <span class="tag">CRM + SAP + Power BI</span>
+            <span class="tag">Market Share</span>
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-top">
+            <h3>VERDE AGRITECH — Head Comercial</h3>
+            <div class="meta">2015 — 2019</div>
+          </div>
+          <p>
+            Reestruturação de P&amp;L e alavancas de retenção e eficiência (CAC/LTV).
+            <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>
+          </p>
+          <ul>
+            <li>Redução de CAC em 22% e +32% aumento de retenção; equipe de 17 profissionais. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+            <li>+30% crescimento anual de receita; +25% expansão de market share; +35% aumento de LTV. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Unit Economics</span>
+            <span class="tag">CAC</span>
+            <span class="tag">LTV</span>
+            <span class="tag">Retention</span>
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-top">
+            <h3>PRAVALER — Head Comercial</h3>
+            <div class="meta">2007 — 2015</div>
+          </div>
+          <p>
+            Escala de operação com alta entrega sobre metas e evolução de produtividade comercial.
+            <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>
+          </p>
+          <ul>
+            <li>20.000 novos contratos em um único ano; média 137% das metas trimestrais. <span class="muted">[Sources]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>, <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></li>
+            <li>+35% crescimento de receita e -25% redução do ciclo de vendas; equipe 40+ profissionais. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Scale-up</span>
+            <span class="tag">Playbook</span>
+            <span class="tag">Sales Cycle</span>
+            <span class="tag">Gestão de Times (40+)</span>
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-top">
+            <h3>DAMONE CONSULTORIA — Sales Manager</h3>
+            <div class="meta">2004 — 2006</div>
+          </div>
+          <p class="muted">
+            Crescimento em ERP/SaaS B2B e evolução de eficiência comercial.
+            <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a>
+          </p>
+          <ul>
+            <li>+30% crescimento anual; +25% leads qualificados; 40% taxa de fechamento; -20% churn. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></li>
+          </ul>
+          <div class="tags">
+            <span class="tag">ERP/SaaS</span>
+            <span class="tag">Pipeline</span>
+            <span class="tag">Churn</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competências -->
+    <section id="competencias" class="card" aria-label="Competências e metodologias">
+      <div class="section-title">
+        <h2>Competências</h2>
+        <p>GTM, RevOps e performance orientada a dados</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>Competências estratégicas</h3>
+          <ul>
+            <li>Go-to-Market Strategy (GTM)</li>
+            <li>Revenue Operations (RevOps)</li>
+            <li>Gestão de P&amp;L e orçamento comercial</li>
+            <li>Forecasting e governança de pipeline</li>
+            <li>Estruturação de times comerciais (SDR, AE, CSM)</li>
+            <li>Negociação enterprise e contratos complexos</li>
+            <li>Unit economics (CAC, LTV, Churn, NRR, ARR/MRR)</li>
+            <li>Integração entre Vendas, Marketing, Produto e CS</li>
+          </ul>
+          <p class="small">
+            <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">Cleidson_Fagundes_CV.pdf</a>
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Metodologias &amp; governança</h3>
+          <ul>
+            <li>Winning by Design</li>
+            <li>SPIN Selling</li>
+            <li>BANT</li>
+            <li>OKRs</li>
+            <li>Sales Playbook</li>
+            <li>Sales Enablement</li>
+            <li>Pipeline Review &amp; Forecast Cadence</li>
+          </ul>
+          <p class="small">
+            <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">Cleidson_Fagundes_CV.pdf</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section id="formacao" class="card" aria-label="Formação, idiomas e certificações">
+      <div class="section-title">
+        <h2>Formação &amp; credenciais</h2>
+        <p>Base acadêmica e certificações</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>Formação acadêmica</h3>
+          <ul>
+            <li>MBA — Gestão Estratégica de Pessoas e Processos — Universidade de Coimbra</li>
+            <li>MBA — Gestão Comercial — Fundação Getulio Vargas (FGV)</li>
+            <li>MBA — Gestão Financeira — Insper</li>
+            <li>Bacharelado e Licenciatura em História — UFMG</li>
+          </ul>
+          <p class="small"><span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></p>
+        </div>
+
+        <div class="panel">
+          <h3>Idiomas &amp; certificações</h3>
+          <ul>
+            <li>Inglês C1 Advanced — EF SET 65/100</li>
+            <li>Introdução às OKRs</li>
+            <li>Gestão Ágil de Projetos</li>
+            <li>Career Essentials in Generative AI — Microsoft &amp; LinkedIn</li>
+          </ul>
+          <p class="small"><span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">CV</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perfil -->
+    <section id="perfil" class="card" aria-label="Perfil comportamental">
+      <div class="section-title">
+        <h2>Perfil</h2>
+        <p>Executor Analista (orientado a dados, qualidade e velocidade)</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>Executor Analista</h3>
+          <p>
+            Perfil orientado a análise, fatos e métricas, com alto padrão de qualidade e foco no cumprimento rigoroso de metas.
+            <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a>
+          </p>
+
+          <div class="quad">
+            <div class="q">
+              <h4>Lógica</h4>
+              <p>Decisão baseada em análise, dados e métricas quantitativas. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></p>
+            </div>
+            <div class="q">
+              <h4>Dados</h4>
+              <p>Precisão, perfeccionismo e busca por “zero erro”. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></p>
+            </div>
+            <div class="q">
+              <h4>Qualidade</h4>
+              <p>Gestão vigorosa e direta, com execução ágil e disciplinada. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></p>
+            </div>
+            <div class="q">
+              <h4>Rapidez</h4>
+              <p>Cumprimento rigoroso de metas. <span class="muted">[Source]</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Infográfico</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Infográfico (asset local)</h3>
+          <p class="muted">
+            Abaixo está o infográfico incluído localmente no repositório.
+            <span class="muted">Fonte original:</span> <a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Imagem — Infográfico Arkmeds</a> <span class="muted">[Source]</span>
+          </p>
+          <div style="margin-top:10px">
+            <img src="assets/arkmeds-impact.png" alt="Infográfico de resultados de impacto na Arkmeds (2024-atual)" style="width:100%; height:auto; border-radius:16px; border:1px solid rgba(255,255,255,.12);" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fontes -->
+    <section id="fontes" class="card" aria-label="Fontes e materiais">
+      <div class="section-title">
+        <h2>Fontes</h2>
+        <p>Materiais usados para montar este HTML</p>
+      </div>
+
+      <div class="grid" style="grid-template-columns: 1fr; padding-top: 14px;">
+        <div class="panel">
+          <h3>Arquivos e referências</h3>
+          <ul>
+            <li><a class="entity" href="https://www.genspark.ai/api/files/s/M0eTeQYT" target="_blank" rel="noopener">Cleidson_Fagundes_CV.pdf</a> <span class="muted">[Source]</span></li>
+            <li><a class="entity" href="https://www.genspark.ai/api/files/s/xGYPI1U5" target="_blank" rel="noopener">Portfólio Executivo_ Cleidson Fagundes.pdf</a> <span class="muted">[Source]</span></li>
+            <li><a class="entity" href="https://www.genspark.ai/api/files/s/SZJG6SAi" target="_blank" rel="noopener">Imagem original — Foto (headshot)</a> <span class="muted">[Source]</span></li>
+            <li><a class="entity" href="https://www.genspark.ai/api/files/s/E76xmycG" target="_blank" rel="noopener">Imagem original — Infográfico Arkmeds</a> <span class="muted">[Source]</span></li>
+          </ul>
+
+          <p class="small">
+            Observação: este repositório contém somente os assets visuais (PNG) e o HTML.
+            Caso você queira, posso montar uma versão com os PDFs também (para download no site).
+          </p>
+        </div>
+      </div>
+
+      <div class="foot">
+        <div><strong>Publicação no GitHub:</strong> suba a pasta inteira com <span class="mono">index.html</span> e a pasta <span class="mono">assets/</span>.</div>
+        <div class="hr"></div>
+        <div class="small"><a href="#top">Voltar ao topo</a></div>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
